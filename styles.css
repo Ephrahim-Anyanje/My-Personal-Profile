@@ -1,0 +1,61 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  .rubik-distressed-regular {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+}
+
+.Card {
+  background: darkgray;
+  padding: 30px;
+  border-radius: 15px;
+  max-width: 350px;
+  text-align: center;
+}
+
+.profile-pic {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+h1 {
+  font-size: 24px;
+  color: darkred;
+  margin-bottom: 10px;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.intro {
+  font-size: 25px;
+  color: darkred;
+  margin-bottom: 10px;
+  text-align: center;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-style: italic;
+}
+
+.social_links a {
+  text-decoration: underline;
+  color: azure;
+  background: gold;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin: 0 5px;
+}
+
+.social_links a:hover {
+  background: #555;
+}
